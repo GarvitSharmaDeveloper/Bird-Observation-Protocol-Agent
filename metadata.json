@@ -1,0 +1,5 @@
+{
+  "name": "Observation Protocol Agent",
+  "description": "An intelligent agent that uses Gemini to match user observation descriptions (time, distance, category) to existing protocols. If no match is found, it suggests a new protocol in YAML format.",
+  "requestFramePermissions": []
+}
